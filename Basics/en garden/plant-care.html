@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1b4332">
+    <title>Plant Care | En Garden</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: #344e41;
+            background: #f1f8e9;
+            font-family: Arial, sans-serif;
+        }
+
+        section {
+            scroll-margin-top: 6rem;
+        }
+
+        .site-nav {
+            background: #1b4332;
+        }
+
+        .brand-logo {
+            width: 180px;
+            height: 90px;
+            object-fit: cover;
+            object-position: center;
+            filter: brightness(1.6);
+            mix-blend-mode: screen;
+            border-radius: 8px;
+        }
+
+        .hero {
+            padding: 60px 0;
+        }
+
+        .hero h1 {
+            color: #1b4332;
+            font-size: 3rem;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .product-card,
+        .care-card {
+            height: 100%;
+            border: 0;
+        }
+
+        .product-image,
+        .care-image {
+            width: 100%;
+            height: 190px;
+            object-fit: contain;
+            background: #ffffff;
+            padding: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 0;
+            }
+
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+
+            .hero-image {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="home.html" aria-label="En Garden home">
+                <img src="../images/En%20Garden%20Botanical%20House%20Logo.png" class="brand-logo" alt="En Garden logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation" aria-controls="mainNavigation"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop Plants</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="plant-care.html">Plant Care</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Cart <span class="badge rounded-pill text-bg-light text-success" id="cartCount">0</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section class="bg-white py-5" id="care">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <span class="text-uppercase fw-bold text-success">Simple tips for healthy plants</span>
+                    <h2 class="display-6 fw-bold mt-2 text-success">Plant Care Guide</h2>
+                    <p class="text-secondary">Use these friendly reminders to help each plant in your collection thrive.</p>
+                </div>
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-4">
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.21.jpg" class="card-img-top care-image" alt="Water-grown money plant cuttings"><div class="card-body"><h3 class="h5 text-success">Water-Grown Money Plant</h3><p class="text-secondary mb-0">Keep the roots in clean water and refresh it weekly. Place in bright, indirect light.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.22.jpg" class="card-img-top care-image" alt="Low-light indoor plant collection"><div class="card-body"><h3 class="h5 text-success">Low-Light Plant Collection</h3><p class="text-secondary mb-0">Low-light plants still need some indirect daylight. Water when the top soil feels dry and avoid soggy pots.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.24.jpg" class="card-img-top care-image" alt="Leafy indoor plants beside a window"><div class="card-body"><h3 class="h5 text-success">Leafy Indoor Plant</h3><p class="text-secondary mb-0">Give it bright, indirect light, rotate the pot now and then, and water when the top layer of soil dries.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.4.jpg" class="card-img-top care-image" alt="Monstera-style indoor plant"><div class="card-body"><h3 class="h5 text-success">Monstera Plant</h3><p class="text-secondary mb-0">Provide bright, indirect light and let the top few centimetres of soil dry before watering again.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.5.jpg" class="card-img-top care-image" alt="Fern plant"><div class="card-body"><h3 class="h5 text-success">Fern Plant</h3><p class="text-secondary mb-0">Keep the soil lightly moist, provide indirect light, and give it a humid spot away from hot drafts.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.6.jpg" class="card-img-top care-image" alt="Spider plant"><div class="card-body"><h3 class="h5 text-success">Spider Plant</h3><p class="text-secondary mb-0">Place in bright, indirect light and water when the top of the soil begins to dry.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.7.avif" class="card-img-top care-image" alt="Green foliage plant"><div class="card-body"><h3 class="h5 text-success">Green Foliage Plant</h3><p class="text-secondary mb-0">Use a pot with drainage, keep it in filtered light, and check soil dryness before watering.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.11.jpg" class="card-img-top care-image" alt="Flowering indoor plant"><div class="card-body"><h3 class="h5 text-success">Flowering Plant</h3><p class="text-secondary mb-0">Give it a bright spot with indirect light and remove faded blooms to encourage fresh growth.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.12.avif" class="card-img-top care-image" alt="Succulent plant"><div class="card-body"><h3 class="h5 text-success">Succulent</h3><p class="text-secondary mb-0">Give it plenty of light and water deeply only after its soil has dried completely.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.13.jpg" class="card-img-top care-image" alt="Indoor palm plant"><div class="card-body"><h3 class="h5 text-success">Indoor Palm</h3><p class="text-secondary mb-0">Keep in bright, indirect light and water when the top layer of soil is dry.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.14.jpg" class="card-img-top care-image" alt="Decorative houseplant"><div class="card-body"><h3 class="h5 text-success">Decorative Houseplant</h3><p class="text-secondary mb-0">Choose a spot with filtered daylight and make sure excess water can drain away.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.15.jpg" class="card-img-top care-image" alt="Green houseplant"><div class="card-body"><h3 class="h5 text-success">Green Houseplant</h3><p class="text-secondary mb-0">Wipe dust from leaves occasionally and water only when the surface soil feels dry.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.16.jpg" class="card-img-top care-image" alt="Leafy houseplant"><div class="card-body"><h3 class="h5 text-success">Leafy Houseplant</h3><p class="text-secondary mb-0">Rotate the pot for even growth and keep it away from harsh direct afternoon sun.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.17.jpg" class="card-img-top care-image" alt="Potted houseplant"><div class="card-body"><h3 class="h5 text-success">Potted Greenery</h3><p class="text-secondary mb-0">Check the potting mix before watering and use a container with drainage holes.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.18.jpg" class="card-img-top care-image" alt="Indoor greenery"><div class="card-body"><h3 class="h5 text-success">Indoor Greenery</h3><p class="text-secondary mb-0">Keep away from cold drafts and adjust watering as the room temperature changes.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.19.jpg" class="card-img-top care-image" alt="Small plant on a desk"><div class="card-body"><h3 class="h5 text-success">Desk Plant</h3><p class="text-secondary mb-0">Place near a bright window without harsh direct sun and check the soil before watering.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.20.jpg" class="card-img-top care-image" alt="Indoor plant arrangement"><div class="card-body"><h3 class="h5 text-success">Indoor Plant Arrangement</h3><p class="text-secondary mb-0">Check each pot individually; grouped plants can have different watering needs.</p></div></article></div>
+                    <div class="col"><article class="card care-card shadow-sm"><img src="../images/images.23.jpg" class="card-img-top care-image" alt="Green leaf plant"><div class="card-body"><h3 class="h5 text-success">Green Leaf Plant</h3><p class="text-secondary mb-0">Give it indirect light, wipe leaves clean, and water when the topsoil starts to dry.</p></div></article></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1 fw-semibold">En Garden</p>
+            <small>Grow Green - Live Better</small>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

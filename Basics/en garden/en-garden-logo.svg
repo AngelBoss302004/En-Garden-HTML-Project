@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-labelledby="title">
+  <title id="title">En Garden</title>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="#e8f5e9"/>
+  <path d="M14 39c2-17 16-28 37-27-1 18-13 31-31 31" fill="#40916c"/>
+  <path d="M16 49c8-13 17-22 29-31M28 37l-2-12m8 6 11 1" fill="none" stroke="#1b4332" stroke-linecap="round" stroke-width="2.5"/>
+  <text x="76" y="42" fill="#1b4332" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700">En Garden</text>
+</svg>
